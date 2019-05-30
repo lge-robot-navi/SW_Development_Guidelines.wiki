@@ -36,5 +36,40 @@
         </tbody>
        </table>
 
+<table class="wrapped confluenceTable">
+       <tbody>
+        <tr>
+         <td class="confluenceTd"><span>M-CPP-UNINIT_MEMORY</span></td>
+         <td class="confluenceTd"><span style="color: rgb(255,0,0);">지역 변수</span> 선언 시 <span style="color: rgb(255,0,0);">초기화</span></td>
+        </tr>
+        <tr>
+         <td class="confluenceTd"><span>M-CPP-FLOAT_EQUAL</span></td>
+         <td class="confluenceTd"><span style="color: rgb(255,0,0);">부동소수점</span><span> 비교 시 </span><s><span style="color: rgb(255,0,0);">==, != 사용 금지</span></s></td>
+        </tr>
+        <tr>
+         <td class="confluenceTd"><span>M-CPP-MISSING_RETURN</span></td>
+         <td class="confluenceTd">함수 return 시 값 반환</td>
+        </tr>
+        <tr>
+         <td class="confluenceTd"><span>M-CPP-STR_INIT_LENGTH</span></td>
+         <td class="confluenceTd"><p>문자 배열 크기 = 문자열의 길이 + 1 (null 문자 포함)</p></td>
+        </tr>
+        <tr>
+         <td class="confluenceTd"><span>M-CPP-RETURN_LOCAL</span></td>
+         <td class="confluenceTd"><span style="color: rgb(255,0,0);"><s>로컬 객체</s></span><span>에 대한 </span><span style="color: rgb(255,0,0);"><s>참조 금지</s></span></td>
+        </tr>
+        <tr>
+         <td colspan="1" class="confluenceTd"><span>M-CPP-DEALLOC_PAIR</span></td>
+         <td colspan="1" class="confluenceTd"><p>메모리 할당/해지 방법</p>
+          <ul style="list-style-type: square;">
+           <li><span style="color: rgb(255,0,0);">new</span>() / new - <span style="color: rgb(255,0,0);">delete</span>() / delete</li>
+           <li>new[]() / new[] - delete[]() / delete []</li>
+           <li><span style="color: rgb(255,0,0);">malloc</span>(), calloc(), realloc() - <span style="color: rgb(255,0,0);">free</span>()</li>
+          </ul></td>
+        </tr>
+       </tbody>
+      </table>
+
+
 ### 참고
 * [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
