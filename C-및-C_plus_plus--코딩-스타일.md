@@ -1,3 +1,8 @@
+# C 
+## C 시큐어 코딩 가이드 (행정안전부)
+* [C 시큐어 코딩 가이드 (행정 안전부)](https://www.mois.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000046959&fileSn=1)
+
+
 # C++ 코딩 스타일
 
 <table class="wrapped confluenceTable">
@@ -72,4 +77,5 @@
 
 
 ### 참고
+* [시큐어 코딩 가이드 (C)  - 행정안전부](https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do%3Bjsessionid=fr7QaTyG2gK5o02XJnYETp3havIQ1MGLKMYdWaaEe5me9IOk932SIy2BbP1AM08Z.mopwas54_servlet_engine1?bbsId=BBSMSTR_000000000012&nttId=42152)
 * [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
