@@ -9,7 +9,7 @@
 ## PyCharm에 pylint를 설치 방법
   1. PyCharm 실행
   2. File → Settings → <br />
-     https://github.com/lge-robot-navi/SW_Development_Guidelines/blob/master/images/pylint_1.png
+     ![](https://github.com/lge-robot-navi/SW_Development_Guidelines/blob/master/images/pylint_1.png)
   3. 실행 방법 1) 프로젝트 - 마우스 오른쪽 버튼 → Inspection Code..
   4. 실행 방법 2) <br />
-     https://github.com/lge-robot-navi/SW_Development_Guidelines/blob/master/images/pylint_2.png
+     ![](https://github.com/lge-robot-navi/SW_Development_Guidelines/blob/master/images/pylint_2.png)
