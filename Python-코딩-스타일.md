@@ -13,3 +13,6 @@
   3. 실행 방법 1) 프로젝트 - 마우스 오른쪽 버튼 → Inspection Code..
   4. 실행 방법 2) <br />
      ![](https://github.com/lge-robot-navi/SW_Development_Guidelines/blob/master/images/pylint_2.png)
+
+### 참고
+* [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)
