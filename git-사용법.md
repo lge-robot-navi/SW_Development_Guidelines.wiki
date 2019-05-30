@@ -3,6 +3,7 @@
   * git config --global user.name "<사용자명>"
   * git config --global user.email "<메일 주소>"
 
+# 파일 다운로드/업로드
 ## 전체 가져오기
   * git clone "<github 프로젝트 경로>"
 
