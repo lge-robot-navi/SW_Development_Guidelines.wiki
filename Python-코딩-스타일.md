@@ -6,7 +6,7 @@
   * (W) warning - 파이썬 관련 문제
   * (E) error - 코드 오류
   * (F) fatal - 에러 발생시 pylint 정지
-## PyCharm에 pylint를 설치 방법
+## PyCharm에 pylint 설치 방법
   1. PyCharm 실행
   2. File → Settings → <br />
      ![](https://github.com/lge-robot-navi/SW_Development_Guidelines/blob/master/images/pylint_1.png)
