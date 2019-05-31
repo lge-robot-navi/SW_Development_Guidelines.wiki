@@ -15,7 +15,7 @@
     * 예) git pull origin master
   * ![](https://backlog.com/git-tutorial/kr/img/post/intro/capture_intro3_3_1.png)
 
-### 브랜치 선택
+## 브랜치 선택
 git checkout [-b] "<브랜치 branch>"
 
 ## 업로드
