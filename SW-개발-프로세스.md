@@ -1,0 +1,1 @@
+![](https://image.slidesharecdn.com/2-11automotive-spicev3-0update-160107150411/95/automotive-spice-30-what-is-new-and-what-has-changed-26-638.jpg?cb=1452179189)
