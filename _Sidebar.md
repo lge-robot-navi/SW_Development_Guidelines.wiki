@@ -9,7 +9,7 @@
 * SW 설계
   * 객체 지향 설계 원칙
     * [패키지 설계 원칙](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/SW-%ED%8C%A8%ED%82%A4%EC%A7%80-%EC%84%A4%EA%B3%84-%EC%9B%90%EC%B9%99)
-    * 클래스 설계 원칙
+    * [클래스 설계 원칙](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/SW-%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%84%A4%EA%B3%84-%EC%9B%90%EC%B9%99)
 
 * 코딩 스타일
   * [Python Coding Style](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/Python-%EC%BD%94%EB%94%A9-%EC%8A%A4%ED%83%80%EC%9D%BC)
