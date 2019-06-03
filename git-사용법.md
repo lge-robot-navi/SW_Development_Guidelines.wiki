@@ -35,3 +35,4 @@ git checkout [-b] "<브랜치 branch>"
 
 # 참고 
 * [누구나 쉽게 이해할 수 있는 Git](https://backlog.com/git-tutorial/kr/)
+* [git tag](http://minsone.github.io/git/git-addtion-and-modified-delete-tag)
