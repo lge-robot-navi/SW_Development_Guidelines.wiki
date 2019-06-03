@@ -1,6 +1,7 @@
 # Python
 * [pylint](https://www.pylint.org/)
-   * 
+   * 설치 방법
+     * https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/Python-%EC%BD%94%EB%94%A9-%EC%8A%A4%ED%83%80%EC%9D%BC 참조
 
 # C/C++
 * [cppcheck](http://cppcheck.sourceforge.net/)
