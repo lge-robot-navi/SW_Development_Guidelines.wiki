@@ -12,9 +12,12 @@
 ### ADP
 * Acyclic Dependencies Principle : 패키지간 의존성 순환 X
   * 문제점
-    
+    * ![](https://github.com/lge-robot-navi/SW_Development_Guidelines/blob/master/images/sw_architecture/adp_1.png)
   * 해결 방안
+    * ![](https://github.com/lge-robot-navi/SW_Development_Guidelines/blob/master/images/sw_architecture/adp_2.png)
+    * ![](https://github.com/lge-robot-navi/SW_Development_Guidelines/blob/master/images/sw_architecture/adp_3.png)
 ### SDP
 * Stable Dependencies Principle : 안정적인 패키지에 의존
+  * ![](https://github.com/lge-robot-navi/SW_Development_Guidelines/blob/master/images/sw_architecture/sdp.png)
 ### SAP
 * Stable Abstraction Principle : 추상화
