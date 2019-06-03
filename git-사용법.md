@@ -27,9 +27,11 @@ git checkout [-b] "<브랜치 branch>"
   * ![](https://backlog.com/git-tutorial/kr/img/post/intro/capture_intro3_1_1.png)
 
 ## 버전 관리
-### tag
+### tag 붙이기
   * 방법 1) git tag v버전 
   * 방법 2) git tag -a v버전 -m"설명"
+### tag 확인
+  * git tag
 
 # 참고 
 * [누구나 쉽게 이해할 수 있는 Git](https://backlog.com/git-tutorial/kr/)
