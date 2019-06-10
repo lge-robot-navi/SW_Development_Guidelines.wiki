@@ -1,7 +1,7 @@
 [Home](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki)
 
 git 및 github 사용법
-* [git 사용법 - 파일 업로드/다운로드](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/git-%EC%82%AC%EC%9A%A9%EB%B2%95)
+* [git 사용법 - 파일 업로드/다운로드/태그](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/git-%EC%82%AC%EC%9A%A9%EB%B2%95)
 * [github 사용법 - 브랜치 관리](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/github-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
 [SW 개발 프로세스](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/SW-%EA%B0%9C%EB%B0%9C-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
