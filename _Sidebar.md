@@ -15,7 +15,10 @@ SW 설계
 
 SW 구현
 * 코딩 스타일
-  * [Python Coding Style](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/Python-%EC%BD%94%EB%94%A9-%EC%8A%A4%ED%83%80%EC%9D%BC)
-  * [C Coding Style](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/C-%EC%BD%94%EB%94%A9-%EC%8A%A4%ED%83%80%EC%9D%BC)
-  * [C++ Coding Style](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/C_plus_plus-%EC%BD%94%EB%94%A9-%EC%8A%A4%ED%83%80%EC%9D%BC)
+  * Python
+    * [Python Coding Style](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/Python-%EC%BD%94%EB%94%A9-%EC%8A%A4%ED%83%80%EC%9D%BC)
+    * [Python - SW 구조 설계](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/SW-%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84---Python)
+  * C/C++
+    * [C Coding Style](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/C-%EC%BD%94%EB%94%A9-%EC%8A%A4%ED%83%80%EC%9D%BC)
+    * [C++ Coding Style](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/C_plus_plus-%EC%BD%94%EB%94%A9-%EC%8A%A4%ED%83%80%EC%9D%BC)
 * [SW 정적 검사 도구](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/SW-%EC%A0%95%EC%A0%81-%EA%B2%80%EC%82%AC-%EB%8F%84%EA%B5%AC)
