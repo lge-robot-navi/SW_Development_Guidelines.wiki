@@ -24,6 +24,9 @@ class AbstractClass(metaclass=abc.ABCMeta):
     def operation(self):
         pass
 
+    def template_method(self):
+        self.operation()
+
 
 class ConcreteClass(AbstractClass):
     def __init__(self):
@@ -34,8 +37,7 @@ class ConcreteClass(AbstractClass):
 
 # ---------------------------------------------
 
-c = ConcreteClass()
-c.operation()
-
+a = ConcreteClass()
+a.operation()
 </code>
 </pre>
