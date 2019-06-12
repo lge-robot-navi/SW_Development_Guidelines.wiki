@@ -38,6 +38,6 @@ class ConcreteClass(AbstractClass):
 # ---------------------------------------------
 
 a = ConcreteClass()
-a.operation()
+a.template_method()
 </code>
 </pre>
