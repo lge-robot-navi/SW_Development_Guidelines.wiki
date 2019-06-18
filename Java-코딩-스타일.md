@@ -28,7 +28,7 @@ https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard
     Rule 49. Miscellaneous (MSC)
     Rule 50. Android (DRD)
 
-Recommendations
+### Recommendations
     Rec. 00. Input Validation and Data Sanitization (IDS)
     Rec. 01. Declarations and Initialization (DCL)
     Rec. 02. Expressions (EXP)
