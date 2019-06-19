@@ -9,6 +9,7 @@ SW 설계
   * [SW 디자인 패턴](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/SW-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4)
 * [SW 설계 표준 문서](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/SW-%EC%84%A4%EA%B3%84-%ED%91%9C%EC%A4%80-%EB%AC%B8%EC%84%9C)
 * [UML](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/UML)
+* [프로젝트 - 인터페이스](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
 
 SW 구현
 * 코딩 스타일
@@ -28,6 +29,3 @@ SW 검사
 git 및 github 사용법
 * [git 사용법 - 파일 업로드/다운로드/태그](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/git-%EC%82%AC%EC%9A%A9%EB%B2%95)
 * [github 사용법 - 브랜치 관리](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/github-%EC%82%AC%EC%9A%A9%EB%B2%95)
-
-프로젝트 - 인터페이스
-* [인터페이스](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
