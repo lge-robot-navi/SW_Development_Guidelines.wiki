@@ -26,6 +26,6 @@ SW 구현
 SW 검사
 * [SW 정적 검사 도구](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/SW-%EC%A0%95%EC%A0%81-%EA%B2%80%EC%82%AC-%EB%8F%84%EA%B5%AC)
 
-git 및 github 사용법
+SW 개발도구
 * [git 사용법 - 파일 업로드/다운로드/태그](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/git-%EC%82%AC%EC%9A%A9%EB%B2%95)
 * [github 사용법 - 브랜치 관리](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/github-%EC%82%AC%EC%9A%A9%EB%B2%95)
