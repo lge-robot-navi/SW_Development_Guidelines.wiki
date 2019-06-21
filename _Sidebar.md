@@ -7,7 +7,7 @@ SW 설계
   * [패키지 설계 원칙](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/SW-%ED%8C%A8%ED%82%A4%EC%A7%80-%EC%84%A4%EA%B3%84-%EC%9B%90%EC%B9%99)
   * [클래스 설계 원칙](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/SW-%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%84%A4%EA%B3%84-%EC%9B%90%EC%B9%99)
   * [SW 디자인 패턴](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/SW-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4)
-* [국가 기관 및](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/%EA%B5%AD%EA%B0%80-%EB%B6%80%EC%84%9C-%EB%B0%8F-%ED%91%9C%EC%A4%80-%EB%AC%B8%EC%84%9C)
+* [정부 조직도 및 SW 설계 문서](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/%EC%A0%95%EB%B6%80-%EC%A1%B0%EC%A7%81%EB%8F%84-%EB%B0%8F-SW-%ED%91%9C%EC%A4%80-%EB%AC%B8%EC%84%9C)
 * [SW 설계 문서](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/SW-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C)
 * [UML](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/UML)
 * [프로젝트 - 인터페이스](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
