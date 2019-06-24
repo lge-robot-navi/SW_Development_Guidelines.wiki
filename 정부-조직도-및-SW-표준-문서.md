@@ -19,14 +19,8 @@
 ## [한국인터넷진흥원 (KISA - Korea Internet Security Agency)](https://www.kisa.or.kr/main.jsp)
 * [소프트웨어 아키텍처 기반 설계 모델 및 명세기법 개발](https://www.kisa.or.kr/public/library/report_View.jsp?regno=012241&pageIndex=1&searchType=&searchKeyword=%EC%84%A4%EA%B3%84)
 
-
- 
-# [정보통신산업진흥원 (NIPA - National IT Industry Promotion Agency)](http://www.nipa.kr/main.it)
+## [정보통신산업진흥원 (NIPA - National IT Industry Promotion Agency)](http://www.nipa.kr/main.it)
 * 정보통신연구진흥원, 한국소프트웨어진흥원, 한국전자거래진흥원 통합
-* 
 
-# [소프트웨어정책연구소 (SPRI -  Software Policy & Research Institute)](https://www.spri.kr/)
+### [소프트웨어정책연구소 (SPRI -  Software Policy & Research Institute)](https://www.spri.kr/)
 * 정보통신사업진흥원 산하 부설기관
-* 
-
-# 한국정보사회진흥원
