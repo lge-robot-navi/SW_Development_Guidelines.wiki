@@ -1,8 +1,8 @@
 # 대한민국헌법
 * **제127조** 
-  1. 국가는 과학기술의 혁신과 정보 및 인력의 개발을 통하여 국민경제의 발전에 노력하여야 한다.
-  1. 국가는 국가표준제도를 확립한다.
-  1. 대통령은 제1항의 목적을 달성하기 위하여 필요한 자문기구를 둘 수 있다.
+  1. 국가는 **과학기술의 혁신과 정보 및 인력의 개발을 통하여 국민경제의 발전에 노력**하여야 한다.
+  1. 국가는 **국가표준제도를 확립**한다.
+  1. 대통령은 제1항의 목적을 달성하기 위하여 필요한 **자문기구**를 둘 수 있다.
 
 # 정부 조직도
 ![](https://www.gov.kr/2017/img/page/organization_20170803.png)
@@ -37,10 +37,8 @@
 * 예) [자율주행 인식기술개발용 영상 정보](https://www.data.go.kr/emphasisData/index.do)
 ### [소프트웨어뱅크]()
 * [동영상](https://youtu.be/WVs1XjlIpcI)
-
-
-
-
+* [국가 R&D 과제 조회](https://www.swbank.kr/rnd/rndProjectSearch.do#)
+* [자산검색](https://www.swbank.kr/search/search.do?target=ASSET)
 ### [소프트웨어정책연구소 (SPRI -  Software Policy & Research Institute)](https://www.spri.kr/)
 * 정보통신산업진흥원 산하 부설기관
 ### [SW산업정보종합시스템 (SWIT - SoftWare industry Information Total system)](https://www.swit.or.kr/index.html)
