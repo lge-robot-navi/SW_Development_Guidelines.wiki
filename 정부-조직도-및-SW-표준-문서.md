@@ -8,11 +8,7 @@
 * [무인이동체 기술개발 및 산업성장 전략 - 2015_05_29](https://www.pacst.go.kr/jsp/common/download.jsp?filePath=board&fileName=150528_%EB%AC%B4%EC%9D%B8%EC%9D%B4%EB%8F%99%EC%B2%B4%20%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EC%82%B0%EC%97%85%EC%84%B1%EC%9E%A5%20%EC%A0%84%EB%9E%B5%20%ED%95%9C%EA%B8%80%EB%B3%B8.pdf) / [보고서](https://www.pacst.go.kr/jsp/common/download.jsp?filePath=board&fileName=150528_%EB%AC%B4%EC%9D%B8%EC%9D%B4%EB%8F%99%EC%B2%B4%20%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EC%82%B0%EC%97%85%EC%84%B1%EC%9E%A5%20%EC%A0%84%EB%9E%B5%20%ED%95%9C%EA%B8%80%EB%B3%B8.pdf)
 * [초연결사회 사이버 보안 정책 제언 - 2015_03](https://www.pacst.go.kr/jsp/common/download.jsp?filePath=board&fileName=%EC%9D%B4%EC%8A%88%ED%8E%98%EC%9D%B4%ED%8D%BC%2015-01%20%EC%B4%88%EC%97%B0%EA%B2%B0%EC%82%AC%ED%9A%8C%20%EC%82%AC%EC%9D%B4%EB%B2%84%20%EB%B3%B4%EC%95%88%20%EC%A0%95%EC%B1%85%20%EC%A0%9C%EC%96%B8.pdf)
 
-
-
-
-# 과학기술정보통신부 
-* https://www.msit.go.kr/web/main/main.do
+# [과학기술정보통신부](https://www.msit.go.kr/web/main/main.do) 
 * 과학기술정책 + 정보통신기술(ICT)
 
 
