@@ -8,17 +8,18 @@
 * [무인이동체 기술개발 및 산업성장 전략 - 2015_05_29](https://www.pacst.go.kr/jsp/common/download.jsp?filePath=board&fileName=150528_%EB%AC%B4%EC%9D%B8%EC%9D%B4%EB%8F%99%EC%B2%B4%20%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EC%82%B0%EC%97%85%EC%84%B1%EC%9E%A5%20%EC%A0%84%EB%9E%B5%20%ED%95%9C%EA%B8%80%EB%B3%B8.pdf) / [보고서](https://www.pacst.go.kr/jsp/common/download.jsp?filePath=board&fileName=150528_%EB%AC%B4%EC%9D%B8%EC%9D%B4%EB%8F%99%EC%B2%B4%20%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EC%82%B0%EC%97%85%EC%84%B1%EC%9E%A5%20%EC%A0%84%EB%9E%B5%20%ED%95%9C%EA%B8%80%EB%B3%B8.pdf)
 * [초연결사회 사이버 보안 정책 제언 - 2015_03](https://www.pacst.go.kr/jsp/common/download.jsp?filePath=board&fileName=%EC%9D%B4%EC%8A%88%ED%8E%98%EC%9D%B4%ED%8D%BC%2015-01%20%EC%B4%88%EC%97%B0%EA%B2%B0%EC%82%AC%ED%9A%8C%20%EC%82%AC%EC%9D%B4%EB%B2%84%20%EB%B3%B4%EC%95%88%20%EC%A0%95%EC%B1%85%20%EC%A0%9C%EC%96%B8.pdf)
 
-# [과학기술정보통신부](https://www.msit.go.kr/web/main/main.do) 
-* 과학기술정책 + 정보통신기술(ICT)
-
-
-지식재산전략기획단
-
-
-
 # [행정안전부](https://www.mois.go.kr/frt/a01/frtMain.do)
 * [소프트웨어 개발보안 가이드 p15 - 활동 주체별 개발보안 활동](https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000012&nttId=60850)
 * [공개SW를 활용한 소프트웨어 개발보안 점검가이드](https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000012&nttId=48386)
+
+# [과학기술정보통신부](https://www.msit.go.kr/web/main/main.do) 
+* 과학기술정책 + 정보통신기술(ICT)
+* [정보통신정책실 - 소프트웨어정책관](https://www.msit.go.kr/web/msipContents/contents.do?mId=NTUx) - [소프트웨어정책방향 2018_03_26](http://software.kaist.ac.kr/board/download_file.php?ASN=102_1521765881&BDN=BD1050&IDX=6)
+
+
+
+
+
 
 # [한국인터넷진흥원 (KISA - Korea Internet Security Agency)](https://www.kisa.or.kr/main.jsp)
 * [소프트웨어 아키텍처 기반 설계 모델 및 명세기법 개발](https://www.kisa.or.kr/public/library/report_View.jsp?regno=012241&pageIndex=1&searchType=&searchKeyword=%EC%84%A4%EA%B3%84)
