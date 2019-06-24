@@ -21,6 +21,8 @@
 
 ## [정보통신산업진흥원 (NIPA - National IT Industry Promotion Agency)](http://www.nipa.kr/main.it)
 * 정보통신연구진흥원, 한국소프트웨어진흥원, 한국전자거래진흥원 통합
-
 ### [소프트웨어정책연구소 (SPRI -  Software Policy & Research Institute)](https://www.spri.kr/)
-* 정보통신사업진흥원 산하 부설기관
+* 정보통신산업진흥원 산하 부설기관
+### [SW산업정보종합시스템 (SWIT - SoftWare industry Information Total system)](https://www.swit.or.kr/index.html)
+* [SW법령정보](https://www.swit.or.kr/IS/web/info1_01.jsp)
+* [소프트웨어사업 영향평가 가이드라인 2018_10_15](https://www.swit.or.kr/IS/web/isCbmRefView.jsp?ref_sq=796&schCode=)
