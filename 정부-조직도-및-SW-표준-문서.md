@@ -22,6 +22,11 @@
 
 ## [정보통신산업진흥원 (NIPA - National IT Industry Promotion Agency)](http://www.nipa.kr/main.it)
 * 정보통신연구진흥원, 한국소프트웨어진흥원, 한국전자거래진흥원 통합
+* [종료 사업](http://www.nipa.kr/biz/unusedBiz.it?menuNo=328)
+  * SW공학 요소기술개발 및 활용
+  * SW공학경쟁력강화
+  * SW공학 인식개선 및 기술보급 확산
+  * 
 ### [공공데이터포털 (DATA.go.kr)]()
 * 예) [자율주행 인식기술개발용 영상 정보](https://www.data.go.kr/emphasisData/index.do)
 ### [소프트웨어정책연구소 (SPRI -  Software Policy & Research Institute)](https://www.spri.kr/)
@@ -30,7 +35,6 @@
 * [SW법령정보](https://www.swit.or.kr/IS/web/info1_01.jsp)
 * [SW발주기술쳬계](https://www.swit.or.kr/DP/DPS/IntroductionSkill1.jsp)
 * [소프트웨어사업 영향평가 가이드라인 2018_10_15](https://www.swit.or.kr/IS/web/isCbmRefView.jsp?ref_sq=796&schCode=)
-
-## [정보통신기획평가원 (IITP - Institute of Information & Communications Technology Planning & Evaluation)](https://www.iitp.kr/kr/1/introduce/intromovies.it)
+### [정보통신기획평가원 (IITP - Institute of Information & Communications Technology Planning & Evaluation)](https://www.iitp.kr/kr/1/introduce/intromovies.it)
 * [2019년도 인공지능 정부 연구개발 통합 사업설명회 발표자료](https://www.iitp.kr/file/download.it?seq=4999)
 * [4차 산업혁명 도래에 대비한 데이터 기반 기술수준평가 및 수준향상 방안 최종보고서 (2019_01_26)](https://www.iitp.kr/file/download.it?seq=3886)
