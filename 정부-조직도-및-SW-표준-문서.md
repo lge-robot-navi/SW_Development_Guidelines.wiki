@@ -26,3 +26,5 @@
 ### [SW산업정보종합시스템 (SWIT - SoftWare industry Information Total system)](https://www.swit.or.kr/index.html)
 * [SW법령정보](https://www.swit.or.kr/IS/web/info1_01.jsp)
 * [소프트웨어사업 영향평가 가이드라인 2018_10_15](https://www.swit.or.kr/IS/web/isCbmRefView.jsp?ref_sq=796&schCode=)
+
+## [정보통신기획평가원 (IITP - Institute of Information & Communications Technology Planning & Evaluation)](https://www.iitp.kr/kr/1/introduce/intromovies.it)
