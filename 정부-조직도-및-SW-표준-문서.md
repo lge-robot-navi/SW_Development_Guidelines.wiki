@@ -1,3 +1,8 @@
+# 국가과학기술자문회의
+* [오픈데이터오픈사이언스 정책](https://www.pacst.go.kr/jsp/common/download.jsp?filePath=board&fileName=%EC%98%A4%ED%94%88%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%98%A4%ED%94%88%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4%20%EC%A0%95%EC%B1%851.pdf)
+
+
+
 # 정부 조직도
 ![](https://www.gov.kr/2017/img/page/organization_20170803.png)
 
@@ -5,7 +10,6 @@
 * https://www.msit.go.kr/web/main/main.do
 * 과학기술정책 + 정보통신기술(ICT)
 
-국가과학기술자문회의
 
 지식재산전략기획단
 
