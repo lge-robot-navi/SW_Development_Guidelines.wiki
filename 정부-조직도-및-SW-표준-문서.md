@@ -25,6 +25,9 @@
 * 정보통신산업진흥원 산하 부설기관
 ### [SW산업정보종합시스템 (SWIT - SoftWare industry Information Total system)](https://www.swit.or.kr/index.html)
 * [SW법령정보](https://www.swit.or.kr/IS/web/info1_01.jsp)
+* [SW발주기술쳬계](https://www.swit.or.kr/DP/DPS/IntroductionSkill1.jsp)
 * [소프트웨어사업 영향평가 가이드라인 2018_10_15](https://www.swit.or.kr/IS/web/isCbmRefView.jsp?ref_sq=796&schCode=)
 
 ## [정보통신기획평가원 (IITP - Institute of Information & Communications Technology Planning & Evaluation)](https://www.iitp.kr/kr/1/introduce/intromovies.it)
+* [2019년도 인공지능 정부 연구개발 통합 사업설명회 발표자료](https://www.iitp.kr/file/download.it?seq=4999)
+* [4차 산업혁명 도래에 대비한 데이터 기반 기술수준평가 및 수준향상 방안 최종보고서 (2019_01_26)](https://www.iitp.kr/file/download.it?seq=3886)
