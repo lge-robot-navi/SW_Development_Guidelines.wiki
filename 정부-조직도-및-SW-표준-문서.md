@@ -22,6 +22,8 @@
 
 ## [정보통신산업진흥원 (NIPA - National IT Industry Promotion Agency)](http://www.nipa.kr/main.it)
 * 정보통신연구진흥원, 한국소프트웨어진흥원, 한국전자거래진흥원 통합
+### [공공데이터포털 (DATA.go.kr)]()
+* 예) [자율주행 인식기술개발용 영상 정보](https://www.data.go.kr/emphasisData/index.do)
 ### [소프트웨어정책연구소 (SPRI -  Software Policy & Research Institute)](https://www.spri.kr/)
 * 정보통신산업진흥원 산하 부설기관
 ### [SW산업정보종합시스템 (SWIT - SoftWare industry Information Total system)](https://www.swit.or.kr/index.html)
