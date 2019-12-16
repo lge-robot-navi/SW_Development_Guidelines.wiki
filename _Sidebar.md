@@ -1,8 +1,6 @@
-[정부 조직도 및 SW 표준 문서](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/%EC%A0%95%EB%B6%80-%EC%A1%B0%EC%A7%81%EB%8F%84-%EB%B0%8F-SW-%ED%91%9C%EC%A4%80-%EB%AC%B8%EC%84%9C)
-
-
-
 [Home](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki)
+
+[정부 조직도 및 SW 표준 문서](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/%EC%A0%95%EB%B6%80-%EC%A1%B0%EC%A7%81%EB%8F%84-%EB%B0%8F-SW-%ED%91%9C%EC%A4%80-%EB%AC%B8%EC%84%9C)
 
 [SW 개발 프로세스](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/SW-%EA%B0%9C%EB%B0%9C-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
 
