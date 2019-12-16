@@ -14,7 +14,7 @@ SW 설계
 * [프로젝트 - 인터페이스](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
 
 SW 구현
-* [라이선스 GPL 3.0] (https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4)
+* [라이선스 GPL 3.0](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4)
 * 코딩 스타일
   * Python
     * [Python Coding Style](https://github.com/lge-robot-navi/SW_Development_Guidelines/wiki/Python-%EC%BD%94%EB%94%A9-%EC%8A%A4%ED%83%80%EC%9D%BC)
